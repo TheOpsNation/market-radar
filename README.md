@@ -1,9 +1,13 @@
 # OpsNation / market-radar
 
-Dados e análises do mercado de engenharia.
+**Este repositório não tem conteúdo.** O Market Radar é desenvolvido no repositório `jobs`.
 
-Relatórios derivados das vagas públicas, com metodologia, período e limites da amostra.
+| Procuro... | Link |
+| --- | --- |
+| Método, scripts e status | [jobs/me-contrata/market-radar](https://github.com/TheOpsNation/jobs/tree/main/me-contrata/market-radar) |
+| Vocabulário de competências | [skills.yaml](https://github.com/TheOpsNation/roadmaps/blob/main/skills.yaml) |
+| Vagas | [jobs](https://github.com/TheOpsNation/jobs) |
 
-## Status
+---
 
-Em fundação. Funcionalidades ainda não implementadas.
+**OpsNation** — One Nation. Endless Engineering.
